@@ -15,11 +15,9 @@
 
 ---
 
-## `>_ whoami`
+## `$ cat about.yml`
 
 ```yaml
-name:      Camila Moreira
-role:      Cybersecurity student
 focus:     [red team, web app security, adversary emulation]
 also:      blue team labs, so I know what my attacks leave behind
 languages: [Portuguese (native), English, Russian]
