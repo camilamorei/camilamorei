@@ -14,9 +14,6 @@
 </p>
 
 ---
-
-## About me
-
 ```yaml
 focus:     [red team, web app security, adversary emulation]
 also:      blue team labs, so I know what my attacks leave behind
