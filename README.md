@@ -15,7 +15,7 @@
 
 ---
 
-## `$ cat about.yml`
+## About me
 
 ```yaml
 focus:     [red team, web app security, adversary emulation]
