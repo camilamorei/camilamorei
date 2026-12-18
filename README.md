@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/banner.svg" alt="Camila Moreira, Cybersecurity Student, Red Team" width="100%"/>
+  <img src="./profile/banner.svg" alt="Camila Moreira, Offensive Security, Purple Team" width="100%"/>
 </p>
 
 <p align="center">
@@ -15,12 +15,12 @@
 
 ---
 ```yaml
-focus:     [red team, web app security, adversary emulation]
-also:      blue team labs, so I know what my attacks leave behind
+focus:     [offensive security, purple team, adversary emulation]
+also:      detection engineering, so I know what my attacks leave behind
 languages: [Portuguese (native), English, Russian]
 ```
 
-I'm mostly on the offensive side: web vulnerabilities, Active Directory attacks and emulating real adversary techniques. I also build some blue team labs, because knowing how an attack gets detected makes me a better attacker.
+I work on the offensive side with a purple team view: web vulnerabilities, Active Directory attacks and emulating real adversary techniques, then writing the detection each one should trigger. Knowing both sides makes me a better attacker and a better defender.
 
 ---
 
