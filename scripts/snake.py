@@ -3,8 +3,8 @@ import json, os, sys, urllib.request
 
 USER = os.environ.get("GH_USER", "camilamorei")
 OUT = sys.argv[1] if len(sys.argv) > 1 else "profile/snake.svg"
-COLORS = ["#161b22", "#450a0a", "#991b1b", "#dc2626", "#ef4444"]
-SNAKE = "#fca5a5"
+COLORS = ["#161b22", "#3b0764", "#6b21a8", "#9333ea", "#a855f7"]
+SNAKE = "#d8b4fe"
 CS, GAP, PAD, STEP, LENGTH = 12, 3, 16, 0.07, 6
 
 query = '{user(login:"%s"){contributionsCollection{contributionCalendar{weeks{contributionDays{contributionCount weekday}}}}}}' % USER

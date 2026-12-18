@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3200&pause=900&color=ef4444&center=true&vCenter=true&width=560&lines=break+it+first%2C+then+explain+how+to+catch+it;MITRE+ATT%26CK+%E2%80%A2+Burp+Suite+%E2%80%A2+Active+Directory;web+pentest+%E2%80%A2+OWASP+Top+10+%E2%80%A2+bug+bounty" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3200&pause=900&color=a855f7&center=true&vCenter=true&width=560&lines=break+it+first%2C+then+explain+how+to+catch+it;MITRE+ATT%26CK+%E2%80%A2+Burp+Suite+%E2%80%A2+Active+Directory;web+pentest+%E2%80%A2+OWASP+Top+10+%E2%80%A2+bug+bounty" alt="typing"/>
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/camila-moreira-maciel-6178893a5/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/camilamorei?tab=followers"><img src="https://img.shields.io/github/followers/camilamorei?style=for-the-badge&logo=github&label=Follow&labelColor=000000&color=991b1b" alt="Followers"/></a>
+  <a href="https://github.com/camilamorei?tab=followers"><img src="https://img.shields.io/github/followers/camilamorei?style=for-the-badge&logo=github&label=Follow&labelColor=000000&color=6b21a8" alt="Followers"/></a>
 </p>
 
 ---
@@ -134,5 +134,5 @@ I work on the offensive side with a purple team view: web vulnerabilities, Activ
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=camilamorei&style=for-the-badge&color=991b1b&labelColor=000000&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=camilamorei&style=for-the-badge&color=6b21a8&labelColor=000000&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
