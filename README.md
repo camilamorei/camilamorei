@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/banner.svg?v=4" alt="Camila, Offensive Security, Purple Team" width="100%"/>
+  <img src="https://raw.githubusercontent.com/camilamorei/camilamorei/5f4d6e2/profile/banner.svg" alt="Camila, Offensive Security, Purple Team" width="100%"/>
 </p>
 
 <p align="center">
